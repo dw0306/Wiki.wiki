@@ -20,5 +20,5 @@ crontab -r : 예약된 작업 삭제
 
 ### 예
 ```
-10 * * * * /home/ncadmin/CronShell/CM_DATA_LOADER_VOC_H.csh > /dev/null
+10 * * * * /home/ncmin/C232l/CC_H.csh > /dev/null
 ```
